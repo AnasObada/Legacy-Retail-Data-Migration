@@ -1,0 +1,5 @@
+Proposed FD				Violations		Current status
+InvoiceNo → InvoiceDate			   43			Needs investigation
+InvoiceNo → CustomerID			   0			Supported by data
+StockCode → Description			  1,324			Needs investigation
+CustomerID → Country			Pending review 		Needs investigation
